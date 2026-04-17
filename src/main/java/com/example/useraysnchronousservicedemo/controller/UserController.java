@@ -19,9 +19,11 @@ public class UserController {
             summary = "This endpoints inserts/updates/deletes data in bulk and returns a uuid for a user to check the status" +
                     "of the request in the future"
             )
-    @PostMapping("/bulkWrtieeUsers")
+    @PostMapping("/bulkWriteUsers")
     public String bulkWriteUsers(@RequestBody final List<UserRequest> users) {
         final var uuid = UUID.randomUUID().toString();
+        // Because the method below is async, the user will not be affected
+        // by anything below. The user will get the uuid and will know none the wiser.
         userService.bulkValidateAndWrite(users, uuid);
         return uuid;
     }

@@ -20,11 +20,11 @@ import java.util.List;
 @RequiredArgsConstructor
 public class RequestStatusService {
     private final RequestStatusRepository repository;
-    public void updateStatus(final String uuid, final Enum<Status> status) {
+    public void updateStatus(final String uuid, final Status status) {
         repository.updateRequestStatus(new RequestStatus(uuid, status));
     }
 
-    public void updateStatusWithErrors(final String uuid, final Enum<Status> status, final List<Error> errors) {
+    public void updateStatusWithErrors(final String uuid, final Status status, final List<Error> errors) {
         repository.updateRequestStatus(new RequestStatus(uuid, status, errors));
     }
     public void insertStatus(final String uuid, final List<UserRequest> batchUserRequests) {
