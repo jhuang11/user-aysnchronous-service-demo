@@ -11,10 +11,12 @@ import java.util.stream.Collectors;
 
 @Getter
 public class UserContext {
+
     private final List<User> existingUsers;
     private final List<UserRequest> userRequests;
     private final Map<Integer, User> usersById;
     private final Map<String, User> usersByEmail;
+    
     public UserContext(final List<User> existingUsers, List<UserRequest> userRequests) {
         this.existingUsers = existingUsers;
         this.userRequests = userRequests;
