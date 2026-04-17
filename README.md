@@ -1,9 +1,10 @@
 # User Asynchronous Service Demo
 ## Description
-The purpose of this application is to demonstrate what an asynchronous service would look like structurally.  
+The purpose of this application is to demonstrate what an asynchronous service would look like structurally. A user would use this service to bulk write accounts/users (insert, update, delete) asynchronously through an endpoint and then check the status of the request via a diffrent endpoint.    
+
 The clear callout is that the business case is not to be taken seriously. In the real world, creating users need to be instantaneous and synchronous The domain was chosen because the contract is easy to demonstrate.
   
-At this point, the program isn't fully functional. It's just the illustrate the structure of said asynchronous service. Please see the section on Working towards MVP:
+At this point, the program isn't fully functional. It's just the illustrate the structure of said asynchronous service. Please see the section on Working towards MVP for more details on what is needed.
 
 ## Getting Started
 To run the program, run:
