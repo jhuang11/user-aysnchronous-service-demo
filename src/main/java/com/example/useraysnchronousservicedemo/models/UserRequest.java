@@ -1,4 +1,4 @@
-package com.example.useraysnchronousservicedemo.dto;
+package com.example.useraysnchronousservicedemo.models;
 
 import com.example.useraysnchronousservicedemo.enums.Action;
 import jakarta.annotation.Nullable;
@@ -11,7 +11,7 @@ import java.time.LocalDate;
 @Builder
 public class UserRequest {
 
-    private Enum<Action> action;
+    private Action action;
     @Nullable
     private Integer id;
     @Nullable
@@ -22,5 +22,4 @@ public class UserRequest {
     private String email;
     @Nullable
     private LocalDate dateOfBirth;
-
 }

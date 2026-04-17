@@ -3,7 +3,7 @@ package com.example.useraysnchronousservicedemo.errors;
 import lombok.RequiredArgsConstructor;
 
 @RequiredArgsConstructor
-public class InvalidEmailError implements RequestError {
+public class InvalidEmailError implements Error {
     private final String email;
 
     @Override

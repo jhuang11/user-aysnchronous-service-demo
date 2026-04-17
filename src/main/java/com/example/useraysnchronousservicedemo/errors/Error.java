@@ -1,6 +1,6 @@
 package com.example.useraysnchronousservicedemo.errors;
 
-public interface ValidationError {
+public interface Error {
     String code();
     String message();
 }

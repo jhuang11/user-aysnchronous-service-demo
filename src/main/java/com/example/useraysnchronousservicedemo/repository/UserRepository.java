@@ -1,22 +1,23 @@
 package com.example.useraysnchronousservicedemo.repository;
 
-import com.example.useraysnchronousservicedemo.entity.UserEntity;
-import lombok.RequiredArgsConstructor;
+import com.example.useraysnchronousservicedemo.models.User;
 import org.springframework.stereotype.Repository;
 
 import java.util.List;
 
+/**
+ * @todo actually set up sql database and implement logic
+ */
 @Repository
-@RequiredArgsConstructor
 public class UserRepository {
 
-    public void addUsers(List<UserEntity> newUsers) {}
+    public void insertUsers(List<User> newUsers) {}
 
-    public List<UserEntity> getAllUsers() {
+    public List<User> getAllUsers() {
         return List.of();
     }
 
-    public void updateUsers(List<UserEntity> updatedUsers) {}
+    public void updateUsers(List<User> updatedUsers) {}
 
     public void deleteUsers(List<Integer> userIds) {}
 

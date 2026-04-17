@@ -1,20 +1,16 @@
 package com.example.useraysnchronousservicedemo.repository;
 
-import com.example.useraysnchronousservicedemo.entity.RequestStatusEntity;
-import com.example.useraysnchronousservicedemo.enums.Status;
+import com.example.useraysnchronousservicedemo.models.RequestStatus;
 import org.springframework.stereotype.Repository;
 
+/**
+ * @todo actually set up sql database and implement logic
+ */
 @Repository
 public class RequestStatusRepository {
-    public void insertNewRequestStatus(final RequestStatusEntity requestStatusEntity) {
+    public void insertNewRequestStatus(final RequestStatus requestStatus) {}
 
-    }
+    public void updateRequestStatus(final RequestStatus requestStatus) {}
 
-    public void updateRequestStatus(final RequestStatusEntity requestStatus) {
-
-    }
-
-    public RequestStatusEntity getRequest(final String uuid) {
-        return null;
-    }
+    public RequestStatus getRequest(final String uuid) {return null;}
 }

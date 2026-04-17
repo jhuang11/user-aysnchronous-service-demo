@@ -3,7 +3,7 @@ package com.example.useraysnchronousservicedemo.errors;
 import lombok.RequiredArgsConstructor;
 
 @RequiredArgsConstructor
-public class EmailExistsError implements DataIntegrityError{
+public class EmailExistsError implements Error {
 
     private final String email;
 
@@ -14,6 +14,6 @@ public class EmailExistsError implements DataIntegrityError{
 
     @Override
     public String message() {
-        return "";
+        return "The email: " + email + " already exists.";
     }
 }

@@ -22,5 +22,4 @@ public class UserAysnchronousServiceDemoApplication {
     public static void main(String[] args) {
         SpringApplication.run(UserAysnchronousServiceDemoApplication.class, args);
     }
-
 }
